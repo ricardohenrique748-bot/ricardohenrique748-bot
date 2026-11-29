@@ -109,10 +109,10 @@ $ git log --author="ricardo" --oneline=false
 ## `06` GitHub
 
 <div align="center">
-<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=ricardohenrique748-bot&show_icons=true&include_all_commits=true&locale=pt-br&bg_color=10161B&title_color=E7A64C&text_color=ECE9E2&icon_color=57B8AC&border_color=2A363F&border_radius=10" />
-<img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=ricardohenrique748-bot&layout=compact&locale=pt-br&bg_color=10161B&title_color=E7A64C&text_color=ECE9E2&border_color=2A363F&border_radius=10" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ricardohenrique748-bot&show_icons=true&include_all_commits=true&locale=pt-br&bg_color=10161B&title_color=E7A64C&text_color=ECE9E2&icon_color=57B8AC&border_color=2A363F&border_radius=10" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ricardohenrique748-bot&layout=compact&locale=pt-br&bg_color=10161B&title_color=E7A64C&text_color=ECE9E2&border_color=2A363F&border_radius=10" />
 <br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ricardohenrique748-bot&bg_color=10161B&color=8FA0AB&line=E7A64C&point=57B8AC&area=true&area_color=E7A64C&hide_border=true" />
+<img height="170" src="https://streak-stats.demolab.com/?user=ricardohenrique748-bot&background=10161B&ring=E7A64C&fire=E7A64C&currStreakNum=ECE9E2&sideNums=ECE9E2&currStreakLabel=E7A64C&sideLabels=8FA0AB&dates=8FA0AB&stroke=2A363F&border=2A363F&locale=pt_BR" />
 </div>
 
 ---
