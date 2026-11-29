@@ -4,7 +4,8 @@
 
 <p><code>● disponível para novos projetos</code></p>
 
-<a href="https://www.linkedin.com/in/ricardohenriquepereiradaluz/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-171F25?style=for-the-badge&logo=linkedin&logoColor=E7A64C" /></a>
+<a href="https://github.com/ricardohenrique748-bot/ricardohenrique748-bot/raw/main/assets/curriculo-ricardo-luz.pdf"><img src="https://img.shields.io/badge/Currículo-E7A64C?style=for-the-badge&logo=readdotcv&logoColor=12100A" /></a>
+<a href="https://www.linkedin.com/in/ricardo-henrique-pereira-da-luz-02a469289/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-171F25?style=for-the-badge&logo=linkedin&logoColor=E7A64C" /></a>
 <a href="https://www.instagram.com/rickluuz_/" target="_blank"><img src="https://img.shields.io/badge/Instagram-171F25?style=for-the-badge&logo=instagram&logoColor=E7A64C" /></a>
 <a href="mailto:ricardohenrique748@gmail.com"><img src="https://img.shields.io/badge/E--mail-171F25?style=for-the-badge&logo=gmail&logoColor=E7A64C" /></a>
 <a href="https://wa.me/5599991754230" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-171F25?style=for-the-badge&logo=whatsapp&logoColor=E7A64C" /></a>
@@ -35,27 +36,11 @@ Desenvolvo de ponta a ponta: **APIs REST, front-end em React/Next.js, apps Andro
 
 ## `03` Experiência
 
-```diff
-$ git log --author="ricardo" --oneline=false
-
-+ #c41a9e  ago/2026 — atual     Desenvolvedor Full Stack · LeadTrack
-           TypeScript, Python, Java, APIs REST, React, apps Android e iOS
-
-+ #7e20b3  mai/2026 — atual     Dev Full Stack & Consultor de PCM · GVEL
-           EstruturaGV, consultoria de PCM e análise financeira da frota
-
-+ #a90f52  2022 — atual         Consultor de PCM e Desenvolvedor de Sistemas
-           Sistemas sob medida para transporte e locação de pesados
-
-  #3bd8f1  jun/2024 — mai/2026  Supervisor de Planejamento · Eunaman
-           PCM de frota pesada, GeoFrotas, telemetria, suprimentos
-
-  #62c0a4  mar/2023 — mai/2024  Almoxarife · CCO · Unidas
-           Inventário, telemetria e códigos de falha
-
-  #f15e07  abr/2022 — mar/2023  Assistente Administrativo · Almoxarife
-           Imperagro (Imperatriz, MA) · Malut (Açailândia, MA)
-```
+<div align="center">
+<img src="assets/gitlog.svg" width="100%" alt="Experiência profissional — git log" />
+<br/><br/>
+<a href="https://github.com/ricardohenrique748-bot/ricardohenrique748-bot/raw/main/assets/curriculo-ricardo-luz.pdf"><img src="https://img.shields.io/badge/↓_Baixar_currículo_(PDF)-E7A64C?style=for-the-badge&logoColor=12100A" /></a>
+</div>
 
 ## `04` Skills
 
@@ -91,9 +76,10 @@ $ git log --author="ricardo" --oneline=false
 ## `05` Formação
 
 ```yaml
-- Engenharia de Software:    UniFatecie (cursando)
-- MBA em Logística:          Faculdade Faveni
-- Administração de Empresas: Faculdade Unidas
+- Engenharia de Software:            UniFatecie (cursando)
+- Graduação em Administração:        UNISA
+- MBA em Logística Empresarial:      Estácio
+- Pós em Gestão de Pessoas:          FAVENI
 ```
 
 ## `06` GitHub
