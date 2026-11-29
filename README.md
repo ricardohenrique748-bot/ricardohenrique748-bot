@@ -12,19 +12,9 @@
 
 </div>
 
-```bash
-$ whoami --verbose
-nome:      Ricardo Henrique Pereira da Luz
-cargo:     Dev Full Stack
-stack:     TypeScript · React · Next.js · Python · Java
-mobile:    Android · iOS
-dados:     Power BI · DAX · SQL · telemetria
-domínio:   PCM · frota · manutenção · suprimentos
-origem:    Açailândia, MA → São Paulo, SP
-
-$ status
-→ disponível para novos projetos
-```
+<div align="center">
+<img src="assets/whoami.svg" width="100%" alt="whoami — Ricardo Henrique Pereira da Luz, Dev Full Stack" />
+</div>
 
 ## `01` Sobre
 
