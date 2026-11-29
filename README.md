@@ -37,7 +37,7 @@ Desenvolvo de ponta a ponta: **APIs REST, front-end em React/Next.js, apps Andro
 ## `03` Experiência
 
 <div align="center">
-<img src="assets/gitlog.svg" width="100%" alt="Experiência profissional — git log" />
+<img src="assets/gitlog.svg?v=2" width="100%" alt="Experiência profissional — git log" />
 <br/><br/>
 <a href="https://github.com/ricardohenrique748-bot/ricardohenrique748-bot/raw/main/assets/curriculo-ricardo-luz.pdf"><img src="https://img.shields.io/badge/↓_Baixar_currículo_(PDF)-E7A64C?style=for-the-badge&logoColor=12100A" /></a>
 </div>
