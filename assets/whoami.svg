@@ -19,7 +19,7 @@ text{font-family:"JBM","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;fo
 <text x="32" y="92" class="ln" style="animation-delay:0.30s"><tspan class="pr">$ whoami --verbose</tspan></text>
 <text x="32" y="122" class="ln" style="animation-delay:0.85s"><tspan class="k">nome:</tspan><tspan x="128.0" class="v">Ricardo Henrique Pereira da Luz</tspan></text>
 <text x="32" y="152" class="ln" style="animation-delay:1.03s"><tspan class="k">cargo:</tspan><tspan x="128.0" class="v">Dev Full Stack</tspan></text>
-<text x="32" y="182" class="ln" style="animation-delay:1.21s"><tspan class="k">stack:</tspan><tspan x="128.0" class="v">TypeScript · React · Next.js · Python · Java</tspan></text>
+<text x="32" y="182" class="ln" style="animation-delay:1.21s"><tspan class="k">stack:</tspan><tspan x="128.0" class="v">TypeScript · React · Next.js · Node.js · Java</tspan></text>
 <text x="32" y="212" class="ln" style="animation-delay:1.39s"><tspan class="k">mobile:</tspan><tspan x="128.0" class="v">Android · iOS</tspan></text>
 <text x="32" y="242" class="ln" style="animation-delay:1.57s"><tspan class="k">dados:</tspan><tspan x="128.0" class="v">Power BI · DAX · SQL · telemetria</tspan></text>
 <text x="32" y="272" class="ln" style="animation-delay:1.75s"><tspan class="k">domínio:</tspan><tspan x="128.0" class="v">PCM · frota · manutenção · suprimentos</tspan></text>

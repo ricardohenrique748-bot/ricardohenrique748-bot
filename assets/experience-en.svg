@@ -16,67 +16,67 @@ text{font-family:"JBM","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <g class="c" style="animation-delay:0.25s">
 <circle cx="36" cy="87" r="6.5" fill="#10161B" stroke="#E7A64C" stroke-width="2"/>
 <text x="64" y="92" class="h">#c41a9e</text>
-<text x="832" y="92" class="d" text-anchor="end">2022 — atual</text>
-<text x="64" y="118" class="t">Fundador &amp; Diretor de Tecnologia</text>
+<text x="832" y="92" class="d" text-anchor="end">2022 — present</text>
+<text x="64" y="118" class="t">Founder &amp; CTO</text>
 <text x="64" y="140" class="s"><tspan class="o">Lynus Tech</tspan><tspan class="d"> · lynustech.com.br</tspan></text>
-<text x="64" y="170" class="b"><tspan class="o">▹ </tspan>Software house de sistemas de gestão para transporte, logística e locação</text>
-<text x="64" y="192" class="b"><tspan class="o">▹ </tspan>Plataformas web e apps Android/iOS de frota, manutenção e custos operacionais</text>
-<text x="64" y="214" class="b"><tspan class="o">▹ </tspan>Stack: TypeScript, React, Python, Java, APIs REST e Power BI</text>
+<text x="64" y="170" class="b"><tspan class="o">▹ </tspan>Software studio building management systems for transport, logistics and rental</text>
+<text x="64" y="192" class="b"><tspan class="o">▹ </tspan>Platforms (web) and Android/iOS apps for fleet, maintenance and operating costs</text>
+<text x="64" y="214" class="b"><tspan class="o">▹ </tspan>Stack: TypeScript, React, Python, Java, REST APIs and Power BI</text>
 </g>
 <g class="c" style="animation-delay:0.47s">
 <circle cx="36" cy="249" r="6.5" fill="#10161B" stroke="#E7A64C" stroke-width="2"/>
 <text x="64" y="254" class="h">#7e20b3</text>
-<text x="832" y="254" class="d" text-anchor="end">jun/2026 — atual</text>
-<text x="64" y="280" class="t">Consultor de PCM e Desenvolvedor de Sistemas</text>
+<text x="832" y="254" class="d" text-anchor="end">jun/2026 — present</text>
+<text x="64" y="280" class="t">Full Stack Developer &amp; Maintenance Planning Consultant</text>
 <text x="64" y="302" class="s"><tspan class="o">Grupo VEL</tspan><tspan class="d"> · São José do Rio Preto, SP</tspan></text>
-<text x="64" y="332" class="b"><tspan class="o">▹ </tspan>Criei o EstruturaGV (web + mobile): OS, checklists e backlog digitais, sem controle manual</text>
-<text x="64" y="354" class="b"><tspan class="o">▹ </tspan>Estruturei o PCM das oficinas e da frota rodocaçamba: preventiva por km e gestão de backlog</text>
-<text x="64" y="376" class="b"><tspan class="o">▹ </tspan>Painéis Power BI de disponibilidade física, MTBF, MTTR e custo de manutenção por veículo</text>
-<text x="64" y="398" class="b"><tspan class="o">▹ </tspan>Análise de custo e rentabilidade por veículo e motorista (dados MoveTruck) para a diretoria</text>
+<text x="64" y="332" class="b"><tspan class="o">▹ </tspan>Built EstruturaGV (web + mobile): digital work orders, checklists and backlog</text>
+<text x="64" y="354" class="b"><tspan class="o">▹ </tspan>Set up maintenance planning for the workshops and dump-truck fleet: km-based preventive</text>
+<text x="64" y="376" class="b"><tspan class="o">▹ </tspan>Power BI dashboards: availability, MTBF, MTTR and maintenance cost per vehicle</text>
+<text x="64" y="398" class="b"><tspan class="o">▹ </tspan>Cost and profitability analysis per vehicle and driver (MoveTruck data) for the board</text>
 </g>
 <g class="c" style="animation-delay:0.69s">
 <circle cx="36" cy="433" r="6.5" fill="#10161B" stroke="#E7A64C" stroke-width="2"/>
 <text x="64" y="438" class="h">#a90f52</text>
-<text x="832" y="438" class="d" text-anchor="end">jun/2026 — atual</text>
-<text x="64" y="464" class="t">Desenvolvedor de Sistemas</text>
-<text x="64" y="486" class="s"><tspan class="o">Oliveira Locações</tspan><tspan class="d"> · locação de pesados</tspan></text>
-<text x="64" y="516" class="b"><tspan class="o">▹ </tspan>Sistema sob medida que centralizou faturamento, repasses, contas a pagar e manutenção</text>
-<text x="64" y="538" class="b"><tspan class="o">▹ </tspan>Indicadores de telemetria e painéis da frota para programar manutenção e operação</text>
+<text x="832" y="438" class="d" text-anchor="end">jun/2026 — present</text>
+<text x="64" y="464" class="t">Systems Developer</text>
+<text x="64" y="486" class="s"><tspan class="o">Oliveira Locações</tspan><tspan class="d"> · heavy vehicle rental</tspan></text>
+<text x="64" y="516" class="b"><tspan class="o">▹ </tspan>Custom system centralizing billing, payouts, accounts payable and maintenance</text>
+<text x="64" y="538" class="b"><tspan class="o">▹ </tspan>Telematics metrics and fleet dashboards to schedule maintenance and operations</text>
 </g>
 <g class="c" style="animation-delay:0.91s">
 <circle cx="36" cy="573" r="6.5" fill="#10161B" stroke="#E7A64C" stroke-width="2"/>
 <text x="64" y="578" class="h">#3bd8f1</text>
 <text x="832" y="578" class="d" text-anchor="end">jul/2025 — jun/2026</text>
-<text x="64" y="604" class="t">Supervisor de Planejamento</text>
+<text x="64" y="604" class="t">Planning Supervisor</text>
 <text x="64" y="626" class="s"><tspan class="o">Eunaman</tspan><tspan class="d"> · Açailândia, MA</tspan></text>
-<text x="64" y="656" class="b"><tspan class="o">▹ </tspan>Desenvolvi o GeoFrotas: fluxos de manutenção automatizados e OS em tempo real, sem planilhas</text>
-<text x="64" y="678" class="b"><tspan class="o">▹ </tspan>Liderei a equipe de planejamento: prioridades, recursos, prazos e metas</text>
-<text x="64" y="700" class="b"><tspan class="o">▹ </tspan>Planejamento de peças, materiais e mão de obra para evitar paradas e retrabalho</text>
+<text x="64" y="656" class="b"><tspan class="o">▹ </tspan>Built GeoFrotas: automated maintenance workflows and real-time work orders</text>
+<text x="64" y="678" class="b"><tspan class="o">▹ </tspan>Led the planning team: priorities, resources, deadlines and targets</text>
+<text x="64" y="700" class="b"><tspan class="o">▹ </tspan>Planned parts, materials and labor to avoid downtime and rework</text>
 </g>
 <g class="c" style="animation-delay:1.13s">
 <circle cx="36" cy="735" r="6.5" fill="#10161B" stroke="#E7A64C" stroke-width="2"/>
 <text x="64" y="740" class="h">#9d4c27</text>
-<text x="832" y="740" class="d" text-anchor="end">jun/2024 — abr/2025</text>
-<text x="64" y="766" class="t">Analista de Suprimentos II</text>
+<text x="832" y="740" class="d" text-anchor="end">jun/2024 — apr/2025</text>
+<text x="64" y="766" class="t">Procurement Analyst II</text>
 <text x="64" y="788" class="s"><tspan class="o">Eunaman</tspan><tspan class="d"> · Açailândia, MA</tspan></text>
-<text x="64" y="818" class="b"><tspan class="o">▹ </tspan>Estruturei o processo de compras e o desenvolvimento de fornecedores da manutenção</text>
+<text x="64" y="818" class="b"><tspan class="o">▹ </tspan>Structured maintenance purchasing and supplier development</text>
 </g>
 <g class="c" style="animation-delay:1.35s">
 <circle cx="36" cy="853" r="6.5" fill="#10161B" stroke="#E7A64C" stroke-width="2"/>
 <text x="64" y="858" class="h">#62c0a4</text>
-<text x="832" y="858" class="d" text-anchor="end">mar/2023 — mai/2024</text>
-<text x="64" y="884" class="t">Analista de Estoque · CCO</text>
+<text x="832" y="858" class="d" text-anchor="end">mar/2023 — may/2024</text>
+<text x="64" y="884" class="t">Inventory Analyst · Control Center</text>
 <text x="64" y="906" class="s"><tspan class="o">Unidas Frota</tspan><tspan class="d"> · Imperatriz, MA</tspan></text>
-<text x="64" y="936" class="b"><tspan class="o">▹ </tspan>Monitoramento da frota em tempo real por telemetria no CCO</text>
-<text x="64" y="958" class="b"><tspan class="o">▹ </tspan>Análise de códigos de falha (DTC) e direcionamento para manutenção preventiva ou corretiva</text>
-<text x="64" y="980" class="b"><tspan class="o">▹ </tspan>Almoxarifado de peças com controle de acurácia de inventário</text>
+<text x="64" y="936" class="b"><tspan class="o">▹ </tspan>Real-time fleet monitoring via telematics in the control center</text>
+<text x="64" y="958" class="b"><tspan class="o">▹ </tspan>Fault-code (DTC) analysis routed to preventive or corrective maintenance</text>
+<text x="64" y="980" class="b"><tspan class="o">▹ </tspan>Parts warehouse with inventory accuracy control</text>
 </g>
 <g class="c" style="animation-delay:1.57s">
 <circle cx="36" cy="1015" r="6.5" fill="#10161B" stroke="#E7A64C" stroke-width="2"/>
 <text x="64" y="1020" class="h">#f15e07</text>
 <text x="832" y="1020" class="d" text-anchor="end">2017 — 2023</text>
-<text x="64" y="1046" class="t">Início de carreira</text>
-<text x="64" y="1068" class="s"><tspan class="o">Imperagro · Malut Ferragens · Clínica de Nefrologia</tspan></text>
-<text x="64" y="1098" class="b"><tspan class="o">▹ </tspan>Administrativo, financeiro, faturamento, almoxarifado e apoio às compras</text>
+<text x="64" y="1046" class="t">Early career</text>
+<text x="64" y="1068" class="s"><tspan class="o">Imperagro · Malut Ferragens · Nephrology Clinic</tspan></text>
+<text x="64" y="1098" class="b"><tspan class="o">▹ </tspan>Administration, finance, billing, warehouse and purchasing support</text>
 </g>
 </svg>

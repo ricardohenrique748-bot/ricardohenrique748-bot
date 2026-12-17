@@ -4,9 +4,10 @@
 
 <p><code>● disponível para novos projetos</code></p>
 
+<p><b>🇧🇷 Português</b> · <a href="README.en.md">🇺🇸 English</a></p>
+
 <a href="https://github.com/ricardohenrique748-bot/ricardohenrique748-bot/raw/main/assets/curriculo-ricardo-luz.pdf"><img src="https://img.shields.io/badge/Currículo-E7A64C?style=for-the-badge&logo=readdotcv&logoColor=12100A" /></a>
-<a href="https://www.linkedin.com/in/ricardo-henrique-pereira-da-luz-02a469289/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-171F25?style=for-the-badge&logo=linkedin&logoColor=E7A64C" /></a>
-<a href="https://www.instagram.com/rickluuz_/" target="_blank"><img src="https://img.shields.io/badge/Instagram-171F25?style=for-the-badge&logo=instagram&logoColor=E7A64C" /></a>
+<a href="https://www.linkedin.com/in/ricardohenriquepereiradaluz/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-171F25?style=for-the-badge&logo=linkedin&logoColor=E7A64C" /></a>
 <a href="mailto:ricardohenrique748@gmail.com"><img src="https://img.shields.io/badge/E--mail-171F25?style=for-the-badge&logo=gmail&logoColor=E7A64C" /></a>
 <a href="https://wa.me/5599991754230" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-171F25?style=for-the-badge&logo=whatsapp&logoColor=E7A64C" /></a>
 <a href="https://github.com/ricardohenrique748-bot?tab=followers" target="_blank"><img src="https://custom-icon-badges.demolab.com/github/followers/ricardohenrique748-bot?style=for-the-badge&color=171F25&labelColor=10161B&logo=github&logoColor=57B8AC&label=seguidores" /></a>
@@ -25,14 +26,16 @@ Desenvolvo de ponta a ponta: **APIs REST, front-end em React/Next.js, apps Andro
 
 ## `02` Projetos
 
-| Projeto | O que resolve | Stack |
-|---|---|---|
-| **EstruturaGV** · `GVEL` | Gestão e automação da manutenção do grupo: OS, preventiva (PCM), custos e indicadores de frota | `React` `TypeScript` `REST` `Power BI` |
-| **GeoFrotas** · `Eunaman` | Gestão de manutenção e frota de equipamentos pesados (linha amarela), com dados de telemetria | `AppSheet` `Power BI` `Telemetria` |
-| **Dashboard de Pneus e Frotas** | Controle estatístico de processo (CEP), CPK e monitoramento de pressão e desgaste | `Power BI` `DAX` `SQL` |
-| **Modernização de ERP de Manutenção** | Refatoração completa de UI/UX de um sistema de Ordens de Serviço, com design system escalável | `React` `Tailwind` `Design System` |
-| **Kanban de Produtividade** | Gestão de tarefas com drag-and-drop e estado persistente | `Next.js` `Tailwind` `dnd-kit` `Zustand` |
-| **Torre de Controle de Telemetria** | Integração Geotab/Powerfleet: códigos de falha (DTC), alertas e agendamento de manutenção | `Python` `Geotab API` `Powerfleet` |
+| Projeto | O que resolve | Stack | Link |
+|---|---|---|---|
+| **EstruturaGV** · `GVEL` | Gestão e automação da manutenção do grupo: pátio, checklists de inspeção, OS, preventiva (PCM), custos e indicadores de frota | `React` `TypeScript` `REST` `Power BI` | [estruturagv.com.br](https://www.estruturagv.com.br) |
+| **GeoFrotas** · `Eunaman` | Gestão de manutenção e frota de equipamentos pesados (linha amarela), com dados de telemetria | `AppSheet` `Power BI` `Telemetria` | 🔒 uso interno |
+| **Torre de Controle de Telemetria** | Integração Geotab/Powerfleet: códigos de falha (DTC), alertas e agendamento de manutenção | `Python` `Geotab API` `Powerfleet` | 🔒 cliente |
+| **Dashboard de Pneus e Frotas** | Controle estatístico de processo (CEP), CPK e monitoramento de pressão e desgaste | `Power BI` `DAX` `SQL` | 🔒 cliente |
+| **Modernização de ERP de Manutenção** | Refatoração completa de UI/UX de um sistema de Ordens de Serviço, com design system escalável | `React` `Tailwind` `Design System` | 🔒 cliente |
+| **Kanban de Produtividade** | Gestão de tarefas com drag-and-drop e estado persistente | `Next.js` `Tailwind` `dnd-kit` `Zustand` | — |
+
+<sub>🔒 Código de clientes não é público. Demonstração disponível em entrevista.</sub>
 
 ## `03` Experiência
 
@@ -49,10 +52,12 @@ Desenvolvo de ponta a ponta: **APIs REST, front-end em React/Next.js, apps Andro
 <img src="https://img.shields.io/badge/JavaScript-171F25?style=flat-square&logo=javascript&logoColor=57B8AC" />
 <img src="https://img.shields.io/badge/React-171F25?style=flat-square&logo=react&logoColor=57B8AC" />
 <img src="https://img.shields.io/badge/Next.js-171F25?style=flat-square&logo=nextdotjs&logoColor=57B8AC" />
+<img src="https://img.shields.io/badge/Angular-171F25?style=flat-square&logo=angular&logoColor=57B8AC" />
 <img src="https://img.shields.io/badge/Tailwind-171F25?style=flat-square&logo=tailwindcss&logoColor=57B8AC" />
 <img src="https://img.shields.io/badge/Node.js-171F25?style=flat-square&logo=nodedotjs&logoColor=57B8AC" />
 <img src="https://img.shields.io/badge/Python-171F25?style=flat-square&logo=python&logoColor=57B8AC" />
 <img src="https://img.shields.io/badge/Java-171F25?style=flat-square&logo=openjdk&logoColor=57B8AC" />
+<img src="https://img.shields.io/badge/Spring_Boot-171F25?style=flat-square&logo=springboot&logoColor=57B8AC" />
 <img src="https://img.shields.io/badge/Android-171F25?style=flat-square&logo=android&logoColor=57B8AC" />
 <img src="https://img.shields.io/badge/iOS-171F25?style=flat-square&logo=apple&logoColor=57B8AC" />
 <img src="https://img.shields.io/badge/HTML5-171F25?style=flat-square&logo=html5&logoColor=57B8AC" />
@@ -61,7 +66,9 @@ Desenvolvo de ponta a ponta: **APIs REST, front-end em React/Next.js, apps Andro
 <p>
 <img src="https://img.shields.io/badge/Power_BI-171F25?style=flat-square&logo=powerbi&logoColor=E7A64C" />
 <img src="https://img.shields.io/badge/DAX-171F25?style=flat-square&logo=microsoft&logoColor=E7A64C" />
-<img src="https://img.shields.io/badge/SQL-171F25?style=flat-square&logo=postgresql&logoColor=E7A64C" />
+<img src="https://img.shields.io/badge/PostgreSQL-171F25?style=flat-square&logo=postgresql&logoColor=E7A64C" />
+<img src="https://img.shields.io/badge/Supabase-171F25?style=flat-square&logo=supabase&logoColor=E7A64C" />
+<img src="https://img.shields.io/badge/Docker-171F25?style=flat-square&logo=docker&logoColor=E7A64C" />
 <img src="https://img.shields.io/badge/Microsoft_Fabric-171F25?style=flat-square&logo=microsoft&logoColor=E7A64C" />
 <img src="https://img.shields.io/badge/AppSheet-171F25?style=flat-square&logo=google&logoColor=E7A64C" />
 <img src="https://img.shields.io/badge/Vercel-171F25?style=flat-square&logo=vercel&logoColor=E7A64C" />
