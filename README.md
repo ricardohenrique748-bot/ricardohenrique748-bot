@@ -24,16 +24,17 @@ Sou desenvolvedor full stack com uma trajetória pouco comum: passei anos dentro
 
 Desenvolvo de ponta a ponta: **APIs REST, front-end em React/Next.js, apps Android e iOS**, dashboards em **Power BI** e automações, com foco em **UI/UX premium** (dark theme, glassmorphism, design systems). Sou formado em Administração, tenho MBA em Logística e curso Engenharia de Software, então enxergo custo, indicador e processo antes de enxergar tela.
 
-## `02` Projetos
+## `02` Sistemas
 
-| Projeto | O que resolve | Stack | Link |
+| Sistema | O que resolve | Stack | Link |
 |---|---|---|---|
-| **EstruturaGV** · `GVEL` | Gestão e automação da manutenção do grupo: pátio, checklists de inspeção, OS, preventiva (PCM), custos e indicadores de frota | `React` `TypeScript` `REST` `Power BI` | [estruturagv.com.br](https://www.estruturagv.com.br) |
-| **GeoFrotas** · `Eunaman` | Gestão de manutenção e frota de equipamentos pesados (linha amarela), com dados de telemetria | `AppSheet` `Power BI` `Telemetria` | 🔒 uso interno |
-| **Torre de Controle de Telemetria** | Integração Geotab/Powerfleet: códigos de falha (DTC), alertas e agendamento de manutenção | `Python` `Geotab API` `Powerfleet` | 🔒 cliente |
-| **Dashboard de Pneus e Frotas** | Controle estatístico de processo (CEP), CPK e monitoramento de pressão e desgaste | `Power BI` `DAX` `SQL` | 🔒 cliente |
-| **Modernização de ERP de Manutenção** | Refatoração completa de UI/UX de um sistema de Ordens de Serviço, com design system escalável | `React` `Tailwind` `Design System` | 🔒 cliente |
-| **Kanban de Produtividade** | Gestão de tarefas com drag-and-drop e estado persistente | `Next.js` `Tailwind` `dnd-kit` `Zustand` | — |
+| **EstruturaGV** · `GVEL` | Gestão da manutenção do grupo: pátio, checklists de inspeção, entrada e saída de veículos, OS, preventiva e indicadores de frota | `React` `TypeScript` `REST` `Power BI` | [estruturagv.com.br](https://www.estruturagv.com.br) |
+| **Sistema de Locação** · `Oliveira Locações` | Gestão de locadora de veículos pesados: faturamento, repasses, contas a pagar, manutenção da frota e dashboard | `Supabase` `API Sicredi (boletos)` | 🔒 cliente |
+| **PDV** · `Lynus PDV` | Frente de caixa para lojas: vendas, caixa e controle do dia a dia do balcão | `Web` | [sistema-pdv](https://www.lynustech.com.br/sistema-pdv.html) |
+| **Compras** · `LT Compras` | Fluxo completo de compras: solicitação, cotação, pedido e contrato/adiantamento; integração com SAP Business One em construção | `Web` `SAP B1` | [sistema-de-compras](https://www.lynustech.com.br/sistema-de-compras.html) |
+| **Estoque** | Controle de estoque e almoxarifado: entradas, saídas, saldo e inventário | `Web` | [sistema-de-estoque](https://www.lynustech.com.br/sistema-de-estoque-e-almoxarifado.html) |
+
+**Outros projetos:** GeoFrotas (manutenção de linha amarela com telemetria, `AppSheet` `Power BI`) · Torre de Controle de Telemetria (Geotab/Powerfleet, DTC e alertas, `Python`) · Dashboard de Pneus e Frotas (CEP/CPK, `Power BI` `DAX`)
 
 <sub>🔒 Código de clientes não é público. Demonstração disponível em entrevista.</sub>
 

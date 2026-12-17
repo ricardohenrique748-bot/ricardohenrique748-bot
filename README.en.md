@@ -24,16 +24,17 @@ I'm a full stack developer with an unusual path: I spent years inside **fleet an
 
 I build end to end: **REST APIs, React/Next.js front-ends in TypeScript, Android and iOS apps**, **Power BI** dashboards and automations, with a focus on **polished UI/UX** (dark themes, design systems). I hold a degree in Business Administration and an MBA in Logistics, and I'm studying Software Engineering, so I see cost, metrics and process before I see screens.
 
-## `02` Projects
+## `02` Systems
 
-| Project | What it solves | Stack | Link |
+| System | What it solves | Stack | Link |
 |---|---|---|---|
-| **EstruturaGV** · `GVEL` | Maintenance management for a transport group: yard control, inspection checklists, work orders, preventive maintenance, fleet costs and KPIs | `React` `TypeScript` `REST` `Power BI` | [estruturagv.com.br](https://www.estruturagv.com.br) |
-| **GeoFrotas** · `Eunaman` | Maintenance and fleet management for heavy equipment, fed by telematics data | `AppSheet` `Power BI` `Telematics` | 🔒 internal |
-| **Telematics Control Tower** | Geotab/Powerfleet integration: fault codes (DTC), alerts and maintenance scheduling | `Python` `Geotab API` `Powerfleet` | 🔒 client |
-| **Tire & Fleet Dashboard** | Statistical process control (SPC), CPK, tire pressure and wear monitoring | `Power BI` `DAX` `SQL` | 🔒 client |
-| **Maintenance ERP Redesign** | Full UI/UX overhaul of a work-order system with a scalable design system | `React` `Tailwind` `Design System` | 🔒 client |
-| **Productivity Kanban** | Task board with drag-and-drop and persistent state | `Next.js` `Tailwind` `dnd-kit` `Zustand` | — |
+| **EstruturaGV** · `GVEL` | Maintenance management for a transport group: yard control, inspection checklists, vehicle check-in/out, work orders, preventive maintenance and fleet KPIs | `React` `TypeScript` `REST` `Power BI` | [estruturagv.com.br](https://www.estruturagv.com.br) |
+| **Rental System** · `Oliveira Locações` | Heavy-vehicle rental management: billing, payouts, accounts payable, fleet maintenance and dashboard | `Supabase` `Sicredi API (bank slips)` | 🔒 client |
+| **POS** · `Lynus PDV` | Point of sale for retail stores: sales, cash register and daily counter operations | `Web` | [sistema-pdv](https://www.lynustech.com.br/sistema-pdv.html) |
+| **Procurement** · `LT Compras` | End-to-end purchasing: request, quotation, purchase order and contract/advance; SAP Business One integration in progress | `Web` `SAP B1` | [sistema-de-compras](https://www.lynustech.com.br/sistema-de-compras.html) |
+| **Inventory** | Stock and warehouse control: receipts, issues, balances and stock counts | `Web` | [sistema-de-estoque](https://www.lynustech.com.br/sistema-de-estoque-e-almoxarifado.html) |
+
+**Other projects:** GeoFrotas (heavy-equipment maintenance with telematics, `AppSheet` `Power BI`) · Telematics Control Tower (Geotab/Powerfleet, fault codes and alerts, `Python`) · Tire & Fleet Dashboard (SPC/CPK, `Power BI` `DAX`)
 
 <sub>🔒 Client code is not public. Demo available on request.</sub>
 
