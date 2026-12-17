@@ -28,7 +28,7 @@ Desenvolvo de ponta a ponta: **APIs REST, front-end em React/Next.js, apps Andro
 
 | Sistema | O que resolve | Stack | Link |
 |---|---|---|---|
-| **EstruturaGV** · `GVEL` | Gestão da manutenção do grupo: pátio, checklists de inspeção, entrada e saída de veículos, OS, preventiva e indicadores de frota | `React` `TypeScript` `REST` `Power BI` | [estruturagv.com.br](https://www.estruturagv.com.br) |
+| **EstruturaGV** · `GVEL` | Gestão da manutenção do grupo: pátio, checklists de inspeção, entrada e saída de veículos, OS, preventiva e indicadores de frota | `React` `TypeScript` `REST` `Power BI` | 🔒 cliente |
 | **Sistema de Locação** · `Oliveira Locações` | Gestão de locadora de veículos pesados: faturamento, repasses, contas a pagar, manutenção da frota e dashboard | `Supabase` `API Sicredi (boletos)` | 🔒 cliente |
 | **PDV** · `Lynus PDV` | Frente de caixa para lojas: vendas, caixa e controle do dia a dia do balcão | `Web` | [sistema-pdv](https://www.lynustech.com.br/sistema-pdv.html) |
 | **Compras** · `LT Compras` | Fluxo completo de compras: solicitação, cotação, pedido e contrato/adiantamento; integração com SAP Business One em construção | `Web` `SAP B1` | [sistema-de-compras](https://www.lynustech.com.br/sistema-de-compras.html) |

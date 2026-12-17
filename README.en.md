@@ -28,7 +28,7 @@ I build end to end: **REST APIs, React/Next.js front-ends in TypeScript, Android
 
 | System | What it solves | Stack | Link |
 |---|---|---|---|
-| **EstruturaGV** · `GVEL` | Maintenance management for a transport group: yard control, inspection checklists, vehicle check-in/out, work orders, preventive maintenance and fleet KPIs | `React` `TypeScript` `REST` `Power BI` | [estruturagv.com.br](https://www.estruturagv.com.br) |
+| **EstruturaGV** · `GVEL` | Maintenance management for a transport group: yard control, inspection checklists, vehicle check-in/out, work orders, preventive maintenance and fleet KPIs | `React` `TypeScript` `REST` `Power BI` | 🔒 client |
 | **Rental System** · `Oliveira Locações` | Heavy-vehicle rental management: billing, payouts, accounts payable, fleet maintenance and dashboard | `Supabase` `Sicredi API (bank slips)` | 🔒 client |
 | **POS** · `Lynus PDV` | Point of sale for retail stores: sales, cash register and daily counter operations | `Web` | [sistema-pdv](https://www.lynustech.com.br/sistema-pdv.html) |
 | **Procurement** · `LT Compras` | End-to-end purchasing: request, quotation, purchase order and contract/advance; SAP Business One integration in progress | `Web` `SAP B1` | [sistema-de-compras](https://www.lynustech.com.br/sistema-de-compras.html) |
